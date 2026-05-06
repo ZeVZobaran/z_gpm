@@ -51,8 +51,9 @@ from typing import Any, Dict, Iterable, Mapping, Optional, Sequence
 
 import numpy as np
 import pandas as pd
+import sys
 
-from global_qpm_statsmodels import (
+from .base import (
     BayesianGlobalQPM,
     STATE_INDEX,
     STATE_NAMES,

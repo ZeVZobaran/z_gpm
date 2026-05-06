@@ -1,0 +1,13 @@
+pyproject.toml
+applications/brazil/brazil_qpm.py
+applications/brazil/data_format.py
+estudo/global_qpm.py
+zgpm/__init__.py
+zgpm/base.py
+zgpm/diagnostics.py
+zgpm/forecasting.py
+zgpm/params_extraction.py
+zgpm.egg-info/PKG-INFO
+zgpm.egg-info/SOURCES.txt
+zgpm.egg-info/dependency_links.txt
+zgpm.egg-info/top_level.txt

@@ -51,7 +51,7 @@ from typing import Any, Dict, Iterable, Mapping, Optional, Sequence, Tuple
 import numpy as np
 import pandas as pd
 
-from global_qpm_statsmodels import (
+from .base import (
     BayesianGlobalQPM,
     N_STATE,
     OBS_NAMES,

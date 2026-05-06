@@ -14,7 +14,7 @@ from statsmodels.tsa.filters.hp_filter import hpfilter
 from statsmodels.tsa.seasonal import STL
 import matplotlib.pyplot as plt
 
-path = r'D:\Users\c337191\Documents\global_qpm'
+path = r'D:\Users\c337191\Documents\z_gpm'
 data_path = f'{path}/data'
 
 # we want to end up with:
@@ -191,7 +191,7 @@ data_dict['fiscal'] = fiscal_q
 
 data_df = pd.DataFrame(data_dict).dropna()
 data_df = data_df.sort_index()
-
+data_df.to_csv(f'{data_path}/format/brazil_f.csv')
 
 
 

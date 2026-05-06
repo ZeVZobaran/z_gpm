@@ -64,7 +64,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-from global_qpm_statsmodels import (
+from .base import (
     BayesianGlobalQPM,
     EXOG_STATE_NAMES,
     N_OBS,
